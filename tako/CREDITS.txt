@@ -1,0 +1,13 @@
+凧揚げゲーム 素材の出典
+
+富士山の地形
+  国土地理院「標高タイル（基盤地図情報数値標高モデル）」を加工して作成
+  https://maps.gsi.go.jp/development/ichiran.html
+
+人・犬・羊
+  Microsoft Rocketbox（MIT License, Copyright (c) 2020 Microsoft）
+  全文は LICENSE-rocketbox.txt
+  ピースの写真と、銀の羊・金の羊のトロフィーも同じモデルから制作
+
+コンクリート・土・枯れ草の質感
+  Poly Haven（CC0） https://polyhaven.com
